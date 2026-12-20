@@ -1,0 +1,10 @@
+keypoint_file,label,view,original_name,renamed_by_user,note
+front__ext_KakaoTalk_Video_2026_12_13_15_46_22.npz,full,front,KakaoTalk_Video_2026-12-13-15-46-22.mp4,풀정면.mp4,24fps
+side__ext_IMG_6132.npz,half,side,IMG_6132.mov,하프측면.mov,
+front__ext_IMG_5969.npz,full,front,IMG_5969.mov,풀스윙정면.mov,
+diagonal__ext_IMG_6220.npz,full,diagonal,IMG_6220.mov,풀스윙사선.mov,
+side__ext_IMG_6925_3.npz,approach,side,IMG_6925 3.MOV,어프로치측면.MOV,
+side__ext_IMG_7455.npz,half,side,IMG_7455.mov,3:4측면.mov,
+side__ext_IMG_7460_2.npz,putt,side,IMG_7460 2.mov,퍼터측면.mov,
+side__ext_IMG_8677.npz,full,side,IMG_8677.MOV,풀스윙측면.MOV,
+side__ext_IMG_6927.npz,full,side,IMG_6927.MOV,,

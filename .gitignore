@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.venv/
+videos/
+data/processed/
+*.mp4
+*.mov
+*.MOV
