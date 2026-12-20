@@ -1,5 +1,5 @@
 """
-view_compare.py  (새 파일) - viser로 '원본 vs 후처리' 뼈대를 나란히 보고, 프레임마다 예측을 확인하는 점검용 뷰어
+view_compare.py - viser로 '원본 vs 후처리' 뼈대를 나란히 보고, 프레임마다 예측을 확인하는 점검용 뷰어
 
 교수님 p4는 그대로 두고, 화면 확인용으로만 만든 파일. 모델·예측 계산은 p4와 같음
 (checkpoints/best_mlp.pth, 잘라내기 + 창 60, 창별 softmax).

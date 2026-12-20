@@ -80,6 +80,14 @@ python scripts/test_eval.py            # 직접 찍은 테스트 30개  -> 29 / 
 python scripts/test_eval.py --test2    # 다른 사람 · 다른 장소 9개 -> 8 / 9
 ```
 
+Unity 화면 (데모 영상에 쓴 것):
+
+```bash
+python scripts/make_demo_files.py      # data/demo/ 에 영상마다 뼈대 CSV(_post)와 프레임별 예측 CSV(_pred)를 만든다
+```
+
+`unity/`의 스크립트 세 개를 수업에서 받은 Unity 프로젝트의 같은 이름 파일 자리에 넣는다 (`ActionLabelOverlay.cs`는 새 파일). `BlazeDataExtraction`이 붙은 오브젝트에 `ActionLabelOverlay`를 추가하고 `Pred Folder`에 `data/demo/test` 경로를 적은 뒤, `_post.csv`를 불러와 재생하면 화면 왼쪽 위에 프레임별 예측이 표시된다.
+
 ## 5. 결과 요약
 
 학습 영상 120개 안에서 잰 영상 단위 정확도 (세 방향을 섞어 4-fold, 10번 반복, 평가 1,200번)
@@ -115,8 +123,10 @@ scripts/
   swing_crop.py                준비 구간 잘라내기 (p2, p4가 불러 씀)
   test_eval.py                 테스트 영상 전체 예측
   view_compare.py              프레임별 예측을 보는 viser 뷰어
+  make_demo_files.py           Unity 데모용 뼈대 · 예측 CSV 만들기
   vis_postprocess.py, golf_rules.py   뷰어 화면용 뼈대 다듬기 (모델 입력에는 쓰지 않음)
 utils/        viser 뷰어
+unity/        Unity 시각화 스크립트 (예측 패널 ActionLabelOverlay.cs, 수정한 BlazeDataExtraction.cs · BlazePoseDataFile.cs)
 data/
   raw_keypoints/{approach,full,half,putt}/   학습 영상 120개의 키포인트 (파일 이름 앞이 촬영 방향)
   test_keypoints/, test2_keypoints/          테스트 영상 30개 + 9개의 키포인트 (학습에 쓰지 않음)

@@ -8,3 +8,5 @@ data/processed/
 *.mp4
 *.mov
 *.MOV
+data/demo/
+data/output/
